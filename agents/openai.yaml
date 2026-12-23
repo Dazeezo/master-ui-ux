@@ -1,0 +1,14 @@
+interface:
+  display_name: Master UI/UX Agent
+  short_description: Autonomous product design, build, and UI quality audit
+  default_prompt: Use $master-ui-ux to design, implement, test, and refine my app
+    or website autonomously.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
